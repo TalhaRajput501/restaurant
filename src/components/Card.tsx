@@ -1,4 +1,4 @@
-import { Item, Reveal, Stepper } from '@/app/page';
+import { Item, Reveal, Stepper } from '@/app/cp';
 import React from 'react'
 const rs = (n: number) => `Rs. ${n.toLocaleString("en-US")}`;
 
